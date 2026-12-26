@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "_iXf2wo1Gl4",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "2027 será terrível e você ainda não sabe: IA, impostos e o futuro do trabalho",
+   "data": "2026-10-28",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "79TqQVYv7VQ",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "O Lula ganhou. Mas 2027 vem aí e ninguém está pronto (IA, impostos, clima)",
+   "data": "2026-10-27",
+   "canal": "",
+   "fonte": "auto"
+  }
+ ]
+}
