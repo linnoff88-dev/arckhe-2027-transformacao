@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Teste dos 30 dias](guia/assets/banner.jpg)](https://inematds.github.io/2027-transformacao/guia/)
+[![Teste dos 30 dias](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-2027-transformacao/guia/)
 
 ## O que é
 
@@ -10,11 +10,11 @@ Se um robô ficasse 30 dias no seu lugar, o que quebraria? Este kit gratuito é 
 
 ## Guia de uso
 
-**https://inematds.github.io/2027-transformacao/guia/**
+**https://linnoff88-dev.github.io/arckhe-2027-transformacao/guia/**
 
 ## Peça para a sua IA
 
-> Leia o repositório https://github.com/inematds/2027-transformacao (README e PLAYBOOK.md) e me explique em linguagem simples o que o kit faz e o que não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe numa pasta minha, rode os testes e os três exemplos, e depois me entreviste, uma pergunta por vez, para preencher as minhas falhas. Não invente falha, valor nem cliente.
+> Leia o repositório https://github.com/linnoff88-dev/arckhe-2027-transformacao (README e PLAYBOOK.md) e me explique em linguagem simples o que o kit faz e o que não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe numa pasta minha, rode os testes e os três exemplos, e depois me entreviste, uma pergunta por vez, para preencher as minhas falhas. Não invente falha, valor nem cliente.
 
 ## Quanto custa
 
@@ -39,7 +39,7 @@ Este kit serve para você achar o que só você segura no trabalho e cuidar diss
 
 A tese é a de um vídeo sobre a entrevista de Jack Clark, cofundador da Anthropic, à Sky News (15/12/2026). Os números vêm das fontes primárias, com data e ressalva, em [FONTES.md](FONTES.md).
 
-Outra visão do mesmo assunto: [Gestor de IA 2027](https://github.com/inematds/2027-sobreviver) ensina a dizer o que é pronto, conferir a entrega e trocar de IA.
+Outra visão do mesmo assunto: [Gestor de IA 2027](https://github.com/linnoff88-dev/arckhe-2027-sobreviver) ensina a dizer o que é pronto, conferir a entrega e trocar de IA.
 
 ---
 
@@ -48,7 +48,7 @@ Outra visão do mesmo assunto: [Gestor de IA 2027](https://github.com/inematds/2
 Python 3, só biblioteca padrão. Sem rede e sem chave de API. Testado em Linux. No Windows, o comando costuma ser `python` ou `py` no lugar de `python3` (não testado).
 
 ```bash
-git clone https://github.com/inematds/2027-transformacao
+git clone https://github.com/linnoff88-dev/arckhe-2027-transformacao
 cd 2027-transformacao
 python3 -m unittest discover -s tests
 python3 kit/teste30.py ancora kit/exemplo/falhas.csv
@@ -81,4 +81,4 @@ Os testes cobrem: âncora dentro e fora dos 30 dias, lista sem âncora, as três
 
 ## Licença
 
-MIT. Grátis no [inema.club](https://inema.club).
+MIT. Grátis no [arckhe](https://github.com/linnoff88-dev/arckhe-2027-transformacao).

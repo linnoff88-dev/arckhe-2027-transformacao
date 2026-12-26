@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![The 30-Day Test](guia/assets/banner-en.jpg)](https://inematds.github.io/2027-transformacao/guia/en/)
+[![The 30-Day Test](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-2027-transformacao/guia/en/)
 
 ## What it is
 
@@ -10,11 +10,11 @@ If a robot took your place for 30 days, what would break? This free kit is for p
 
 ## User guide
 
-**https://inematds.github.io/2027-transformacao/guia/en/**
+**https://linnoff88-dev.github.io/arckhe-2027-transformacao/guia/en/**
 
 ## Ask your AI
 
-> Read the repository https://github.com/inematds/2027-transformacao (README and PLAYBOOK.md) and explain to me in plain language what the kit does and what it doesn't do. Don't install or change anything before I say yes. Once I say yes: download it into a folder of mine, run the tests and the three examples, and then interview me, one question at a time, to fill in my failures. Don't make up any failure, amount, or customer.
+> Read the repository https://github.com/linnoff88-dev/arckhe-2027-transformacao (README and PLAYBOOK.md) and explain to me in plain language what the kit does and what it doesn't do. Don't install or change anything before I say yes. Once I say yes: download it into a folder of mine, run the tests and the three examples, and then interview me, one question at a time, to fill in my failures. Don't make up any failure, amount, or customer.
 
 ## How much it costs
 
@@ -39,7 +39,7 @@ This kit helps you find what only you are holding together at work and take care
 
 The thesis comes from a video about Sky News's interview with Jack Clark, co-founder of Anthropic (December 15, 2026). The figures come from primary sources, with dates and caveats, in [FONTES.md](FONTES.md) (in Portuguese).
 
-Another view on the same subject: [AI Manager 2027](https://github.com/inematds/2027-sobreviver) teaches you to define what "done" means, check the deliverable, and switch AIs.
+Another view on the same subject: [AI Manager 2027](https://github.com/linnoff88-dev/2027-sobreviver) teaches you to define what "done" means, check the deliverable, and switch AIs.
 
 ---
 
@@ -48,7 +48,7 @@ Another view on the same subject: [AI Manager 2027](https://github.com/inematds/
 Python 3, standard library only. No network and no API key. Tested on Linux. On Windows, the command is usually `python` or `py` instead of `python3` (not tested).
 
 ```bash
-git clone https://github.com/inematds/2027-transformacao
+git clone https://github.com/linnoff88-dev/arckhe-2027-transformacao
 cd 2027-transformacao
 python3 -m unittest discover -s tests
 python3 kit/teste30.py ancora kit/exemplo/falhas.csv
@@ -81,4 +81,4 @@ The tests cover: an anchor inside and outside the 30 days, a list with no anchor
 
 ## License
 
-MIT. Free at [inema.club](https://inema.club).
+MIT. Free at [arckhe](https://arckhe).
